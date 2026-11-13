@@ -1,27 +1,32 @@
 # Site spec
 
-Written by the Analyst from: interview. This is the spec of the sample person, Ada Example, who is fictional. The Analyst role replaces it with yours.
+Written by the Analyst from: CV and site-brief note.
 
 ## Who
-Ada Example, frontend developer who likes fast, accessible web pages.
+Ivan Lutsenko, Android Tech Lead · Mobile Architecture · Engineering Leadership · AI Adoption.
+
+## Goal
+Speaking invitations and connecting with the community (meetups, conferences, on-site in Almaty or remote; not looking for a job or freelance clients).
 
 ## For whom
-Recruiters and teams hiring a junior frontend developer.
+(a guess) Tech conference organizers, meetup curators, community members, and engineering leaders interested in mobile architecture and AI developer tooling.
 
 ## What a visitor should do
-Look at the projects on GitHub, then write an email.
+(a guess) Reach out via email or Telegram to invite Ivan as a speaker, or explore his open-source AI tooling plugins on GitHub.
 
 ## Language
 English (en).
 
 ## Sections
-- Bio: two paragraphs.
-- Projects: two.
-- Links: GitHub, LinkedIn, email.
-- CV: experience, education and skills.
+- First screen: pitch, availability (open to speaking invitations now), city (Almaty, Kazakhstan) and languages (English, Ukrainian, Russian).
+- Bio: two short paragraphs covering his 5+ years building enterprise banking products and his focus on architecture and AI workflows.
+- Projects: 1 project (awac-ai-agent-plugins with GitHub repository link).
+- Links: GitHub, LinkedIn, Telegram, Blog, YouTube, TikTok, personal site, and direct Email.
+- CV: experience (Bereke Bank, QSOFT) and core skills.
+- Certifications and events: 3 events including DevFest Almaty '26 workshop attendee, nullptr.party, and GDG Almaty organizer roles.
 
 ## Left out on purpose
-Nothing.
+Phone number, postal address, and VAT ID (explicitly excluded since no services/freelance are offered and no calls wanted). Projects without public repositories from CV were summarized in bio/experience.
 
 ## Later
-A blog, as an optional module.
+nothing yet

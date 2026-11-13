@@ -1,79 +1,111 @@
 {
   "$schema": "./content.schema.json",
   "language": "en",
-  "name": "Ada Example",
-  "headline": "Frontend developer who likes fast, accessible web pages",
-  "photo": {
-    "src": "assets/avatar.svg",
-    "alt": "Ada Example's avatar: a simple drawing of a head and shoulders in two shades of grey"
-  },
-  "pitch": "I build small, fast websites that everyone can use, and I explain every choice in plain words.",
-  "highlights": [
-    { "text": "Every page I look after scores 100 for accessibility in Lighthouse" },
-    { "text": "Five years of teaching maths: I make technical choices easy to follow" },
-    { "text": "Two open-source projects on GitHub", "url": "https://github.com/octocat" }
-  ],
+  "name": "Ivan Lutsenko",
+  "headline": "Android Tech Lead · Mobile Architecture · Engineering Leadership · AI Adoption",
+  "photo": { "src": "assets/photo.webp", "alt": "Ivan Lutsenko" },
+  "pitch": "Android Tech Lead focused on mobile architecture, engineering leadership, and practical LLM adoption for engineering workflows.",
   "availability": {
-    "text": "Open to junior frontend roles from January 2027.",
+    "text": "Open to speaking invitations now — meetups and conferences, on-site in Almaty or remote. Not looking for a job.",
     "actionLabel": "Write to me",
-    "actionUrl": "mailto:ada@example.com"
+    "actionUrl": "mailto:lutsenkoivan@gmail.com"
   },
-  "location": { "city": "Milan", "country": "Italy", "timeZone": "Europe/Rome" },
+  "location": {
+    "city": "Almaty",
+    "country": "Kazakhstan",
+    "timeZone": "Asia/Almaty"
+  },
   "languages": [
-    { "name": "English", "level": "native" },
-    { "name": "Italian", "level": "B2" }
+    { "name": "English", "level": "C1" },
+    { "name": "Ukrainian", "level": "native" },
+    { "name": "Russian", "level": "native" }
   ],
   "bio": [
-    "I build small, fast websites and the tools around them. Before I wrote code, I taught maths, so I still enjoy explaining things simply.",
-    "This is a sample portfolio of a fictional person. Replace it with your own story."
+    "Android Tech Lead with 5+ years of experience building banking and enterprise mobile products. Currently leading Android engineering and architecture at Bereke Bank.",
+    "Passionate about mobile architecture, developer experience, engineering governance, and practical LLM adoption for engineering teams. Co-organizer of nullptr.party and GDG Almaty."
   ],
   "projects": [
     {
-      "title": "Tide Tables",
-      "description": "A tiny web app that shows today's tides for a chosen harbour, built with plain HTML, CSS and JavaScript.",
-      "github": "https://github.com/octocat/Hello-World"
-    },
-    {
-      "title": "Reading Log",
-      "description": "A static site that lists the books I read, generated from one JSON file.",
-      "github": "https://github.com/octocat/Spoon-Knife",
-      "url": "https://octocat.github.io/Spoon-Knife/"
+      "title": "awac-ai-agent-plugins",
+      "description": "A marketplace of 11 custom Claude Code and Codex plugins: code review, Crashlytics crash forensics, task tracking, and more.",
+      "github": "https://github.com/IvanLutsenko/awac-ai-agent-plugins"
     }
   ],
   "links": [
-    { "label": "GitHub", "url": "https://github.com/octocat" },
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/ada-example" },
-    { "label": "Email", "url": "mailto:ada@example.com" }
+    { "label": "GitHub", "url": "https://github.com/IvanLutsenko" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/ivan-lutsenko/" },
+    { "label": "Telegram", "url": "https://t.me/berzerg" },
+    { "label": "Blog", "url": "https://t.me/maliastra" },
+    { "label": "YouTube", "url": "https://www.youtube.com/@permaliadastra" },
+    { "label": "TikTok", "url": "https://www.tiktok.com/@permaliadastra" },
+    { "label": "Site", "url": "https://ivan.nullptr.party/" },
+    { "label": "Email", "url": "mailto:lutsenkoivan@gmail.com" }
   ],
   "cv": {
     "experience": [
       {
-        "role": "Junior Frontend Developer",
-        "organization": "Example Studio",
-        "start": "2024",
+        "role": "Android Tech Lead",
+        "organization": "Bereke Bank",
+        "start": "2022-12",
         "end": "present",
-        "summary": "Build and maintain marketing sites; brought every page to a Lighthouse accessibility score of 100."
+        "summary": "Own Android architecture and tech stack strategy for Bereke Business; scaled the Android group from 4 to 12 engineers and led modularization to 292 modules."
       },
       {
-        "role": "Maths Teacher",
-        "organization": "Example Secondary School",
-        "start": "2019",
-        "end": "2024",
-        "summary": "Taught maths to students aged 11 to 16 and ran the after-school coding club."
-      }
-    ],
-    "education": [
-      {
-        "title": "Web Development Bootcamp",
-        "organization": "Example Academy",
-        "year": "2023"
+        "role": "Android Team Lead",
+        "organization": "QSOFT",
+        "start": "2021-11",
+        "end": "2022-09",
+        "summary": "Led teams of 2–4 Android developers across enterprise products, covering architecture, code review, mentoring, and delivery."
       },
       {
-        "title": "BSc Mathematics",
-        "organization": "Example University",
-        "year": "2018"
+        "role": "Android Developer",
+        "organization": "QSOFT",
+        "start": "2020-11",
+        "end": "2021-11",
+        "summary": "Developed client-server services from scratch, integrated NFC/QR workflows, and mentored trainee Android developers."
       }
     ],
-    "skills": ["HTML", "CSS", "JavaScript", "Accessibility", "Git"]
-  }
+    "skills": [
+      "Kotlin",
+      "Coroutines",
+      "Jetpack Compose",
+      "Clean Architecture",
+      "Modularization",
+      "CI/CD",
+      "AI & LLM Workflows",
+      "Engineering Leadership"
+    ]
+  },
+  "builtAt": {
+    "event": "DevFest Almaty '26",
+    "date": "2026-11-13"
+  },
+  "events": [
+    {
+      "name": "DevFest Almaty '26",
+      "date": "2026-11-13",
+      "city": "Almaty",
+      "role": "attendee",
+      "sessions": [
+        {
+          "type": "workshop",
+          "title": "AI-Native Web Development, Hands-On"
+        }
+      ]
+    },
+    {
+      "name": "nullptr.party",
+      "date": "2026-10",
+      "city": "Almaty",
+      "role": "organizer",
+      "url": "https://nullptr.party"
+    },
+    {
+      "name": "Google Developer Group Almaty",
+      "date": "2026-09",
+      "city": "Almaty",
+      "role": "organizer",
+      "url": "https://gdg.community.dev/gdg-almaty"
+    }
+  ]
 }
