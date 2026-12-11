@@ -54,7 +54,7 @@ test("On the daily run, a copy without GitHub Pages switched on skips publishing
   assert.match(steps[pages], /^ *id: pages$/m);
   assert.match(steps[pages], /^ *continue-on-error: \$\{\{ github\.event_name == 'schedule' \}\}$/m);
   // Every step after it runs only when GitHub Pages is there; on a push, a missing Pages fails the run as before.
-  for (const step of steps.slice(pages + 1)) assert.match(step, /^ *if: steps\.pages\.outcome == 'success'$/m, step);
+  for (const step of steps.slice(pages + 1)) assert.match(step, /^ *if: steps\.pages\.outcome == 'success'(?: && .+)?$/m, step);
 });
 
 test("The deploy also runs once a day, so what depends on the date stays right without a push", async () => {
